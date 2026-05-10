@@ -3,13 +3,61 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>高泽良 · 电气工程与自动化 | 个人网站</title>
-    <meta name="description" content="电力系统、自动化控制、数据分析 | 负荷预测 / 报表自动化 / Fuzzy PID 项目作品集" />
-    <link rel="icon" href="/avatar.jpg" />
-    <script type="module" crossorigin src="/assets/index-DPwux1mX.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DB1wMlbX.css">
+    <title>个人介绍 | Personal Profile</title>
+    <meta name="description" content="中英文切换的个人介绍网站，Apple 风格 UI。" />
+    <link rel="stylesheet" href="./site.css" />
   </head>
-  <body class="bg-gradient-to-b from-slate-50 to-white">
-    <div id="root"></div>
+  <body>
+    <header class="nav glass">
+      <div class="container nav-inner">
+        <div class="brand">ZG</div>
+        <nav>
+          <a href="#about" data-i18n="navAbout">关于</a>
+          <a href="#works" data-i18n="navWorks">作品</a>
+          <a href="#contact" data-i18n="navContact">联系</a>
+        </nav>
+        <button id="langToggle" class="lang-btn">EN</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <p class="eyebrow" data-i18n="eyebrow">个人品牌网站</p>
+        <h1 data-i18n="title">你好，我是泽良。</h1>
+        <p class="subtitle" data-i18n="subtitle">一名专注于电气自动化与数据分析的工程学生，喜欢把复杂问题做成简洁好用的方案。</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#works" data-i18n="ctaWork">查看作品</a>
+          <a class="btn" href="#contact" data-i18n="ctaContact">联系我</a>
+        </div>
+      </section>
+
+      <section id="about" class="panel container glass">
+        <h2 data-i18n="aboutTitle">关于我</h2>
+        <p data-i18n="aboutText">我具备电力系统、控制算法和工程软件应用能力，擅长用 Python / MATLAB 将流程自动化，让项目更高效、更可复现。</p>
+      </section>
+
+      <section id="works" class="container cards">
+        <article class="card glass">
+          <h3 data-i18n="work1Title">负荷预测系统</h3>
+          <p data-i18n="work1Text">结合时序模型与机器学习，实现多周期预测与可视化评估。</p>
+        </article>
+        <article class="card glass">
+          <h3 data-i18n="work2Title">自动化报表平台</h3>
+          <p data-i18n="work2Text">打通数据清洗、汇总、图表导出，支持一键生成日报/周报。</p>
+        </article>
+        <article class="card glass">
+          <h3 data-i18n="work3Title">Fuzzy PID 控制实验</h3>
+          <p data-i18n="work3Text">在多种输入与扰动场景下测试控制策略，并自动生成实验报告。</p>
+        </article>
+      </section>
+
+      <section id="contact" class="panel container">
+        <h2 data-i18n="contactTitle">保持联系</h2>
+        <p data-i18n="contactText">如果你有实习、合作或项目机会，欢迎联系我。</p>
+        <a class="link" href="mailto:zelianggao@163.com">zelianggao@163.com</a>
+      </section>
+    </main>
+
+    <script src="./site.js"></script>
   </body>
 </html>
